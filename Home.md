@@ -1,24 +1,13 @@
 Welcome to the Tale wiki. This documentation covers various topics.
 
-# Table of Contents
-
-## 📚 Getting Started
-- [Introduction](./Introduction)
-- [Installation](./Installation)
-- [Quick Start](./QuickStart)
-
-## 🛠️ Implementation
-- [DFG-discovery](./tale-analysis)
-- [EKG-discovery](./ekg-multi-query)
-- [Enhancement](./enhancement)
-
-## 🤖 Experiments
-- [Discovery](./Discovery)
-- [Enhancement](./Enhancement)
+## 📖 Documentation
+Please refer to the tools wikis:
+* [DFG-discovery](https://github.com/SaraPettinari/tale_analysis/wiki)
+* [EKG-discovery](https://github.com/SaraPettinari/ekg_multi_query/wiki)
 
 ## 🌐 External Resources
 - [Pm4py](https://pm4py.fit.fraunhofer.de/)
-- [Neo4](https://neo4j.com/)
+- [Neo4j](https://neo4j.com/)
 - [ROS2](https://docs.ros.org/en/foxy/index.html)
 - [Gazebo](https://gazebosim.org/home)
 
